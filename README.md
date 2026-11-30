@@ -355,4 +355,4 @@ referenced in `AGENTS.md` to be present and accepted.
 12. Security and production hardening
 13. Staging and production deployment
 
-This README describes the approved project direction and must not be treated as permission to redesign the architecture. ftr
+This README describes the approved project direction and must not be treated as permission to redesign the architecture.
