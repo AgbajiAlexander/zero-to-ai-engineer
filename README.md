@@ -360,4 +360,4 @@ This README describes the approved project direction and must not be treated as 
 =======
 This README describes the approved project direction and must not be treated as permission to redesign the architecture.
 >>>>>>> 871185cdcbeec49d7fcecdb62b8560325af1aab5
-drop 
+drop and do what?
